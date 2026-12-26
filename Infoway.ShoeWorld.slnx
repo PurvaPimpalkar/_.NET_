@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Infoway.ShoeWorld.Dal/Infoway.ShoeWorld.Dal.csproj" />
+  <Project Path="Infoway.ShoeWorld.Models/Infoway.ShoeWorld.Models.csproj" />
+  <Project Path="Infoway.ShoeWorld.Repository/Infoway.ShoeWorld.Repository.csproj" />
+  <Project Path="Infoway.ShoeWorld.UI/Infoway.ShoeWorld.UI.csproj" />
+</Solution>
